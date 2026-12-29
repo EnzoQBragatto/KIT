@@ -48,40 +48,87 @@ Você não precisa instalar nada nem saber programar. Tudo acontece no navegador
 
 ## Minha Entrega
 
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
-
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
-
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Organizar e revisar esta entrega do bootcamp. A tarefa real foi transformar o enunciado em um checklist executável e conferir os materiais antes de publicar. O contexto usado é o próprio desafio enviado nesta conversa, sem dados de clientes ou de empresa.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei o [template de bom pedido](02-templates/01-bom-prompt.md) para planejamento de estudos e revisão de entregas. Papel, limites e formato ficam fixos; enunciado, arquivos e tempo disponível mudam a cada uso.
+
+#### 1. Planejamento de estudos
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+Você é meu assistente de estudos para desafios da DIO.
+CONTEXTO: vou fornecer o enunciado de uma entrega real do bootcamp.
+INSTRUÇÃO: transforme somente os requisitos fornecidos em tarefas pequenas.
+OBJETIVO: organizar minha próxima sessão de estudos e evitar esquecer evidências.
+FORMATO: tabela com ação, evidência e critério de conclusão; ao final, liste dúvidas.
+Separe fatos do enunciado de sugestões suas. Não invente prazos nem disponibilidade.
+Se faltar tempo disponível, apresente uma sequência sem horários.
+ENTRADA VARIÁVEL: enunciado e, quando eu informar, tempo disponível e progresso atual.
 ```
 
+#### 2. Revisão de entregas
+
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+Você é meu revisor de entregas da DIO.
+CONTEXTO: vou fornecer os requisitos e os arquivos da minha entrega.
+INSTRUÇÃO: compare cada requisito com uma evidência verificável.
+OBJETIVO: identificar pendências antes da submissão.
+FORMATO: tabela requisito | evidência | status | correção necessária.
+Use os status atendido, pendente ou não verificado. Não confunda intenção com execução.
+Não declare aprovação humana nem acesso público sem evidência.
+Confira links e referências locais quando tiver acesso; caso contrário, marque não verificado.
+Não envie mensagens nem publique conteúdo sem minha autorização explícita.
+ENTRADA VARIÁVEL: enunciado, arquivos, links e restrições de publicação.
 ```
+
+Os [testes e ajustes](registros/resultado.md) usam esta entrega como entrada. Os atalhos finais também estão na pasta [personalizados](personalizados).
 
 ### Minha Delegação
 
+Adaptação do [template de delegação](02-templates/03-delegacao.md):
+
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO
+Organizar e conferir minha entrega do desafio Meu Kit de IA da DIO.
+CONTEXTO
+Estou realizando este desafio e preciso de um kit reutilizável para estudos e revisão.
+RECURSOS
+Enunciado fornecido nesta conversa, kit digitalinnovationone/meu-kit-de-ia e os arquivos desta cópia.
+LIMITES
+Não inventar experiências, disponibilidade, clientes ou aprovação humana do resultado.
+Não expor dados sensíveis. Não enviar mensagens nem alterar compromissos.
+A publicação pública no GitHub EnzoQBragatto está autorizada no pedido inicial.
+SUCESSO
+Dois atalhos adaptados e testados, plano aprovado antes da execução, resultado conferido,
+README preenchido e prints reais dos registros, com link público da minha cópia.
+Antes de começar, mostre como pretende realizar essa tarefa.
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+O plano foi apresentado ao usuário antes da execução. Depois de corrigir uma seleção acidental, ele aprovou explicitamente na conversa. Veja o [registro do plano e do checkpoint](registros/plano.md).
+
+![Captura real do registro do plano no navegador](evidencias/plano.png)
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+Foram produzidos dois atalhos, uma delegação estruturada, um checklist de ações e uma revisão por requisito. A IA conferiu os arquivos usando os critérios do enunciado; a revisão humana final fica para o usuário antes da submissão.
+
+![Captura real do registro do resultado no navegador](evidencias/resultado.png)
+
+Veja o [resultado dos testes](registros/resultado.md), a [conferência](registros/validacao.md) e a [verificação técnica](registros/verificacao-tecnica.json).
+
+Os prints mostram os registros desta execução renderizados no navegador. Não são capturas da interface do chat; a aprovação é transcrita no registro, sem simular uma mensagem visual do usuário.
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Nesta execução, um pedido amplo virou uma sequência com critérios de conclusão. O principal aprendizado demonstrado é pedir um plano, aprová-lo e revisar o resultado por evidências. Não foi medida economia de tempo nem alegado uso anterior dos atalhos. Este relato descreve a execução assistida; a avaliação pessoal final cabe ao usuário.
+
+### Origem e reprodução
+
+Kit original: [digitalinnovationone/meu-kit-de-ia](https://github.com/digitalinnovationone/meu-kit-de-ia), criado pelo Expert Bruno Lima para a DIO. Arquivos originais preservados; personalizações em pastas separadas e nesta seção. Referência consultada: commit `4f783373fa9809b1887254c33e7be49e82d0148b`.
+
+A montagem foi feita pelo Codex com arquivos locais e GitHub CLI autenticado, sem instalação de ferramentas novas. Os atalhos podem ser copiados e usados no navegador. A submissão na plataforma DIO deve ser feita pelo usuário.
