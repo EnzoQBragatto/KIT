@@ -1,0 +1,22 @@
+{
+  "links_locais_ausentes": [],
+  "placeholders_na_entrega": [],
+  "padroes_de_segredos_detectados": [],
+  "imagens_png": {
+    "plano": {
+      "largura": 1400,
+      "altura": 1500
+    },
+    "resultado": {
+      "largura": 1600,
+      "altura": 2400
+    }
+  },
+  "repositorio": {
+    "isPrivate": false,
+    "url": "https://github.com/EnzoQBragatto/meu-kit-de-ia"
+  },
+  "revisao_visual_dos_prints": "realizada pelo assistente",
+  "revisao_humana_final": "a realizar pelo usuário antes da submissão",
+  "limite": "Varredura por padrões não substitui revisão humana."
+}

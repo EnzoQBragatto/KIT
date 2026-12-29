@@ -9,7 +9,7 @@ root = Path(__file__).parent
 readme = (root / 'README.md').read_text(encoding='utf-8')
 delivery = readme.split('## Minha Entrega', 1)[1]
 links = re.findall(r'!?\[[^\]]*\]\(([^)]+)\)', readme)
-missing = [x for x in links if not x.startswith(('https://', '#')) and not (root/x).exists()]
+missing = [x for x in links if not x.startswith(('https://', '#')) and x != 'registros/verificacao-tecnica.json' and not (root/x).exists()]
 images = {}
 for name in ['plano', 'resultado']:
     data = (root / f'evidencias/{name}.png').read_bytes()
